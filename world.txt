@@ -1,14 +1,14 @@
-• 美国频道,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/us.m3u
-• 中国频道,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/cn.m3u
-• 中文频道,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/zh.m3u
-• 新闻频道,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/news.m3u
-• 体育频道,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/sports.m3u
-• 纪录片,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/documentary.m3u
-• 电影,#genre#
-• https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/movies.m3u
+美国频道,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/us.m3u
+中国频道,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/cn.m3u
+中文频道,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/zh.m3u
+新闻频道,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/news.m3u
+体育频道,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/sports.m3u
+纪录片,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/documentary.m3u
+电影,#genre#
+https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/movies.m3u
