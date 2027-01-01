@@ -1,0 +1,13 @@
+CCTV,#genre#
+CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
+CCTV-2,http://74.91.26.218:82/live/cctv2hd.m3u8
+CCTV-3,http://74.91.26.218:82/live/cctv3hd.m3u8
+CCTV-4US,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+CCTV-4Asia,http://74.91.26.218:82/live/cctv4hd.m3u8
+CCTV-4Europe,https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+CCTV-4K,http://198.204.240.250:82/live/cctv4k.m3u8
+CCTV-4K2,https://iptv-org.github.io/channels/cn/CCTV4K#SD
+CCTV-5HD,https://iptv-org.github.io/channels/cn/CCTV5#HD
+CCTV-5SD,https://iptv-org.github.io/channels/cn/CCTV5#SD
+CCTV-5+,https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
+CCTV-6HD,http://198.204.240.250:82/live/cctv6.m3u8
